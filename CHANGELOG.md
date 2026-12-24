@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6 - 2026-12-24
+
+- Rename the plugin display name to PolyInference-PriceColorSync to match the author profile. GUID, DLL name and configuration file are unchanged. User confirmed this build works in game. No functional changes from 1.1.4.
+
 ## 1.1.4 - 2026-10-16
 
 - Restore trader/flea comparison in SMTM hover tooltips: show each valid offer using SMTM's original formatting, better-offer highlighting and price colors. Includes the previously local-only 1.1.3 tooltip update.

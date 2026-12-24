@@ -1,4 +1,4 @@
-# Price Color Sync 1.1.4
+# Price Color Sync 1.1.6
 
 Price Color Sync is a player-client plugin for **SPT 4.1.6 + Show Me The Money 3.0.2**. It makes inventory background tiers and the main SMTM tooltip use the same item valuation, with trader/flea comparison and optional ammo stats.
 
@@ -62,11 +62,11 @@ SMTM optional weapon/armor breakdowns and Item Valuation static descriptions ret
 
 On October 16, 2026, the user confirmed FIR dual-price display and tested non-FIR flea pricing both enabled and disabled successfully. The optimized build passes 166 existing assertions. This is not exhaustive mod-interaction, performance or Fika runtime coverage.
 
-MIT licensed. Credits to Show Me The Money, Item Valuation, SPT, BepInEx and Harmony. No game or third-party assemblies are bundled. Developed and documented with OpenAI Codex assistance. [Source and support](https://github.com/GPTSol6-1/PriceColorSync).
+MIT licensed. Credits to Show Me The Money, Item Valuation, SPT, BepInEx and Harmony. No game or third-party assemblies are bundled. Developed and documented with OpenAI Codex assistance. [Source and support](https://github.com/PolyInference/PriceColorSync).
 
 
 ## Build, troubleshooting and source
 
-Check `BepInEx/LogOutput.log` for `Loading [GPTSol6-1-PriceColorSync 1.1.4]` and initialization errors. Report exact game, SMTM and plugin versions with relevant log excerpts; redact server addresses, session identifiers and credentials. Confirm the intended pricing options after restarting, and compare FIR/non-FIR, banned items and filled cases.
+Check `BepInEx/LogOutput.log` for `Loading [PolyInference-PriceColorSync 1.1.6]` and initialization errors. Report exact game, SMTM and plugin versions with relevant log excerpts; redact server addresses, session identifiers and credentials. Confirm the intended pricing options after restarting, and compare FIR/non-FIR, banned items and filled cases.
 
 The companion source archive contains original C# code, standalone tests and a Windows build script. See BUILD.md. No game or third-party assemblies are included. Development and documentation used OpenAI Codex assistance; earlier model IDs were not recorded. Release preparation used OpenAI Codex (GPT-6). No generated art/audio is included. License: MIT for original plugin code/documentation only; dependency and game licenses remain separate.
